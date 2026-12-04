@@ -93,3 +93,6 @@ pnpm check
 ```
 
 The project is available under the MIT License. Cloud routing, joint multi-image analysis, and local fallback behavior are based on the MIT-licensed [oil-oil/see-skill](https://github.com/oil-oil/see-skill). The DeepSeek icon comes from the official [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) repository.
+## Related reading
+
+- [《一文读懂 DeepSeek Super-agent》](https://book.oiloil.org/articles/deepseek-super-agent-architecture?utm_source=github&utm_medium=referral&utm_campaign=dsh-vision-readme) — Chinese architecture notes on DeepSeek Agent & Harness on [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=dsh-vision-readme).
